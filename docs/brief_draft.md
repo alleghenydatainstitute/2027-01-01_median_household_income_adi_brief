@@ -1,4 +1,4 @@
-# Allegheny County's White–Black Household Income Gap Widened
+# Allegheny County Household Income Gaps Narrow For Some Groups, Widen for Blacks
 
 ## Key Finding
 
